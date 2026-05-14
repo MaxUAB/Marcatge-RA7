@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+
+    <header>
+        <h1>Repaso de JavaScript</h1>
+
+        <nav>
+            <a href="#variables">Variables</a>
+            <a href="#operadores">Operadores</a>
+            <a href="#condicionales">Condicionales</a>
+            <a href="#bucles">Bucles</a>
+            <a href="#arrays">Arrays</a>
+            <a href="#funciones">Funciones</a>
+            <a href="#dom">DOM</a>
+            <a href="#eventos">Eventos</a>
+            <a href="#math">Math</a>
+            <a href="#strings">Strings</a>
+            <a href="#fechas">Fechas</a>
+            <a href="#formularios">Formularios</a>
+            <a href="#errores">Errores</a>
+        </nav>
+    </header>
+
+    <main>
+
+
+        <section id="variables">
+            <h2>Variables y tipos</h2>
+
+            <p>
+                Las variables guardan información de diferentes tipos, 
+                como nombre, string o boolean (true/false)
+            </p>
+
+            <pre>
+let nombre = "Ana";
+let edad = 20;
+let aprobado = true;
+</pre>
+
+            <p>
+                El código crea tres variables con distintos tipos de datos.
+            </p>
+        </section>
+
+
+        <section id="operadores">
+            <h2>Operadores</h2>
+
+            <p>
+                Los operadores permiten hacer operaciones matematicas (sumas, restas...) 
+                o comparaciones númericas
+            </p>
+
+            <pre>
+let suma = 5 + 3;
+let mayor = 10 > 4;
+</pre>
+
+            <p>
+                Se realiza una operación (suma) y una comparación (mayor que)
+            </p>
+        </section>
+
+
+        <section id="condicionales">
+            <h2>Condicionales</h2>
+
+            <p>
+                Los condicionales permiten que el codigo haga diferentes funciones
+                dependiendo si una condición se cumple o no
+            </p>
+
+            <pre>
+let edad = 18;
+
+if (edad >= 18) {
+    console.log("Mayor de edad");
+} else {
+    console.log("Menor de edad");
+}
+</pre>
+
+            <p>
+                El programa comprueba si la edad es mayor o igual a 18.
+                Clasifica a un usuario de mayor de edad si pasa (if) o de menor si no (else)
+            </p>
+        </section>
+
+
+        <section id="bucles">
+            <h2>Bucles</h2>
+
+            <p>
+                Los bucles repiten instruciones una y otra vez hasta el fin del bucle
+            </p>
+
+            <pre>
+for(let i = 1; i <= 5; i++) {
+    console.log(i);
+}
+</pre>
+
+            <p>
+                El bucle muestra números del 1 al 5.
+            </p>
+        </section>
+
+        <section id="arrays">
+            <h2>Arrays</h2>
+
+            <p>
+                Los arrays almacenan varios datos en una sola variable.
+            </p>
+
+            <pre>
+let frutas = ["manzana", "pera", "plátano"];
+console.log(frutas[0]);
+</pre>
+
+            <p>
+               EL codigo crea un array y se muestra el primer elemento.
+            </p>
+        </section>
+
+
+        <section id="funciones">
+            <h2>Funciones</h2>
+
+            <p>
+                Las funciones agrupan código para su eventual reuso
+            </p>
+
+            <pre>
+function saludar(nombre) {
+    return "Hola " + nombre;
+}
+</pre>
+
+            <p>
+                La función devuelve un saludo personalizado.
+            </p>
+
+            <button onclick="mostrarSaludo()">
+                Probar función
+            </button>
+
+            <p id="resultadoSaludo"></p>
+        </section>
+
+
+        <section id="dom">
+            <h2>DOM</h2>
+
+            <p>
+                El DOM permite modificar elementos HTML con JavaScript.
+            </p>
+
+            <pre>
+document.getElementById("texto").innerHTML = "Nuevo texto";
+</pre>
+
+            <p>
+                El código cambia el contenido de un elemento HTML. En este caso, un texto a otro
+            </p>
+
+            <button id="cambiarTexto">Cambiar texto</button>
+
+            <p id="textoDOM">Texto original</p>
+        </section>
+
+
+        <section id="eventos">
+            <h2>Eventos</h2>
+
+            <p>
+                Los eventos detectan acciones del usuario.
+            </p>
+
+            <pre>
+boton.addEventListener("click", function() {
+    alert("Has hecho click");
+});
+</pre>
+
+            <p>
+                Se ejecuta una acción al hacer click.
+            </p>
+
+            <button id="botonEvento">
+                Haz click
+            </button>
+        </section>
+
+
+        <section id="math">
+            <h2>Math</h2>
+
+            <p>
+                Math es un compuesto de operaciones y funciones matematicas
+            </p>
+
+            <pre>
+let numero = Math.random();
+</pre>
+
+            <p>
+                Esta función genera un número aleatorio.
+            </p>
+
+            <button onclick="numeroAleatorio()">
+                Generar número
+            </button>
+
+            <p id="resultadoMath"></p>
+        </section>
+
+
+        <section id="strings">
+            <h2>Strings</h2>
+
+            <p>
+                Los strings representan texto.
+            </p>
+
+            <pre>
+let texto = "JavaScript";
+console.log(texto.length);
+</pre>
+
+            <p>
+                El codigo muestra la longitud del texto.
+            </p>
+        </section>
+
+
+        <section id="fechas">
+            <h2>Fechas</h2>
+
+            <p>
+                 Permite que JavaScript trabaje con fechas y horas.
+            </p>
+
+            <pre>
+let fecha = new Date();
+console.log(fecha);
+</pre>
+
+            <p>
+                Se crea la fecha actual.
+            </p>
+
+            <button onclick="mostrarFecha()">
+                Mostrar fecha
+            </button>
+
+            <p id="resultadoFecha"></p>
+        </section>
+
+
+        <section id="formularios">
+            <h2>Formularios</h2>
+
+            <p>
+                Los formularios permiten introducir datos.
+            </p>
+
+            <pre>
+let nombre = document.getElementById("nombre").value;
+</pre>
+
+            <p>
+                Se obtiene el valor escrito en un input.
+            </p>
+
+            <input type="text" id="nombreInput" placeholder="Escribe tu nombre">
+
+            <button onclick="saludarUsuario()">
+                Enviar
+            </button>
+
+            <p id="mensajeFormulario"></p>
+        </section>
+
+
+        <section id="errores">
+            <h2>Errores típicos</h2>
+
+            <p>
+                Algunos errores comunes son olvidar comillas,
+                paréntesis o usar mal los nombres de variables.
+            </p>
+
+            <pre>
+console.log(nombre)
+</pre>
+
+            <p>
+                Este código da error si la variable nombre no existe.
+            </p>
+        </section>
+
+    </main>
+
+    <script src="java.js"></script>
+</body>
+
+</html>
